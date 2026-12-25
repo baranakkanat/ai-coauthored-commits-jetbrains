@@ -1,0 +1,4 @@
+month,Avg Lines/Commit,Bug-Fix Ratio,Del/Add Ratio,Comment Density,Cyclomatic Complexity,Avg Function Length
+2020-09,12.0,0.5,1.0,0.1246551049081491,1.6348639455782314,8.795748299319728
+2022-02,9.0,0.0,0.125,,,
+2023-02,101.5,0.0,0.5,,,

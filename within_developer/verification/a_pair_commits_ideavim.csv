@@ -1,0 +1,501 @@
+sha,ct,author,tools,kinds,bot_author,n_files,n_prod,subject
+c_9f27046db6bd298f,1793179180,dev_0160,Claude,0,False,1,0,other
+c_47fd8ca37263611a,1793176974,dev_0160,Claude,0,False,1,0,feature: add
+c_96d7018aac368428,1793176974,claude[bot],Claude,0,True,2,0,feature: add
+c_77d6f72b732b097c,1793099547,dev_0160,Claude,0,False,1,0,other
+c_0b2b2f061e608ed9,1793098157,dev_0160,Claude,0,False,2,0,fix
+c_23d89090ffb6ec96,1793098157,dev_0160,Claude,0,False,3,0,fix
+c_3b266a1e667f4b72,1793098156,dev_0160,Claude,0,False,2,0,fix
+c_894fbc2e03514106,1793098156,dev_0160,Claude,0,False,1,0,fix
+c_3efbae95042c84e9,1793086370,claude[bot],Claude,0,True,1,0,test
+c_7db59a5273d4f6db,1793078377,claude[bot],Claude,0,True,1,0,fix
+c_198d7d89f670b2f9,1792746706,dev_0160,Claude,0,False,8,5,build
+c_6b55853ae06d5f12,1792646338,claude[bot],Claude,0,True,1,0,feature: add
+c_c66358c463bffdb9,1792560124,claude[bot],Claude,0,True,1,0,fix
+c_fb1455d4f3b9cbbd,1792486410,claude[bot],Claude,0,True,1,1,other
+c_eb12073d7822cdc7,1792473674,claude[bot],Claude,0,True,1,0,fix
+c_ded70f1e1f81992b,1792214491,claude[bot],Claude,0,True,1,0,fix
+c_41e5ff66ab43cd0e,1792127815,claude[bot],Claude,0,True,1,0,fix
+c_06660a9c22945646,1792072102,dev_0160,Claude,0,False,1,0,fix
+c_2eb6010faeeeb9ce,1792041690,claude[bot],Claude,0,True,1,0,fix
+c_4dbd0b69cbfb6ee3,1791955102,claude[bot],Claude,0,True,1,0,other
+c_dabd9531bad5843b,1791889289,claude[bot],Claude,0,True,1,0,other
+c_be073d5a9f638c02,1791887775,claude[bot],Claude,0,True,2,1,feature: add
+c_8594805c68432b90,1791868947,claude[bot],Claude,0,True,1,0,other
+c_385b0d89366b68b1,1791696086,claude[bot],Claude,0,True,1,0,other
+c_7a8f74bb963450a2,1791609696,claude[bot],Claude,0,True,1,0,fix
+c_d37233a8d24d8904,1791542458,claude[bot],Claude,0,True,1,0,fix
+c_b3c5a5c622d1a9ae,1791541802,claude[bot],Claude,0,True,2,1,fix
+c_f03337aada969051,1791541649,claude[bot],Claude,0,True,1,0,other
+c_f5f16a5f63623191,1791541109,claude[bot],Claude,0,True,3,1,other
+c_6bfcf9e5708c4b31,1791541109,claude[bot],Claude,0,True,2,1,other
+c_54fab1e674059ba8,1791538831,claude[bot],Claude,0,True,2,1,fix
+c_b0d17324d7365fa5,1791535577,claude[bot],Claude,0,True,2,0,test
+c_328ba2fdbd0f20ec,1791535577,claude[bot],Claude,0,True,4,4,fix
+c_3f74aa871b7bbc9c,1791535255,claude[bot],Claude,0,True,2,1,fix
+c_bc5cd4fe178e7dc1,1791535172,claude[bot],Claude,0,True,2,1,fix
+c_00d091aa5f11394e,1791534623,claude[bot],Claude,0,True,2,1,fix
+c_5fe7a60b2f92eb44,1791534555,dev_0108,Claude,0,False,2,1,other
+c_e48021ebb6ba52b5,1791523095,claude[bot],Claude,0,True,1,0,other
+c_54ea01a194522fe2,1791436923,claude[bot],Claude,0,True,1,0,other
+c_d56adc10f9aa9697,1791350486,claude[bot],Claude,0,True,1,0,other
+c_6fdfa648e468e7eb,1791264108,claude[bot],Claude,0,True,1,0,other
+c_a9470e13c760cbcc,1791004808,claude[bot],Claude,0,True,1,0,other
+c_48d36ce14c1bbdd5,1790918501,claude[bot],Claude,0,True,1,0,other
+c_9363f189c33de87b,1790832353,claude[bot],Claude,0,True,1,0,fix
+c_b073757669750e20,1790745778,claude[bot],Claude,0,True,1,0,other
+c_dcc04bb42c985c2d,1790399943,claude[bot],Claude,0,True,1,0,other
+c_fc1471e3d36c56de,1790313656,claude[bot],Claude,0,True,1,0,other
+c_ed8ae4e96ba81e2b,1790235406,claude[bot],Claude,0,True,2,0,feature: add
+c_a021f09a96e76a49,1790227332,claude[bot],Claude,0,True,1,0,other
+c_73643ad9f739aecd,1790079495,dev_0974,Claude,0,False,2,2,other
+c_17f0cd028d14bda6,1789984709,dev_0706,Claude,0,False,6,5,other
+c_b8006a417eb98ba9,1789984709,dev_0706,Claude,0,False,4,4,other
+c_74685ab9eafce85c,1789984709,dev_0706,Claude,0,False,6,5,other
+c_03cad9eaaa1175b6,1788845262,claude[bot],Claude,0,True,1,0,fix
+c_06e7f78b2e42982c,1788585837,claude[bot],Claude,0,True,1,0,other
+c_6bf79a6424a3ca6f,1788499502,claude[bot],Claude,0,True,1,0,fix
+c_63129051ebc2f18e,1788326567,claude[bot],Claude,0,True,1,0,fix
+c_d6da9bbd5f3eca1e,1788252440,claude[bot],Claude,0,True,2,1,fix
+c_5cbde4a96c726a9e,1788252422,claude[bot],Claude,0,True,3,2,fix
+c_6c6f5c60301c1555,1788248847,dev_0160,Claude,0,False,12,9,other
+c_39866051d3a88a9c,1788240139,claude[bot],Claude,0,True,1,0,other
+c_d898231d7101aead,1787898174,dev_0160,Cursor,0,False,1,0,other
+c_9fce93aa607fef85,1787734895,dev_0160,Claude,0,False,1,0,other
+c_fac0ae71903ab20c,1787734895,dev_0160,Cursor,0,False,4,1,feature: add
+c_e988d325dc1d102e,1787722248,claude[bot],Claude,0,True,1,0,other
+c_ebf2a118447ebc37,1787635754,claude[bot],Claude,0,True,1,0,fix
+c_799a5b9051eb70ca,1787315626,claude[bot],Claude,0,True,1,0,fix
+c_8f3f9fb661168bd6,1787315626,claude[bot],Claude,0,True,1,1,other
+c_80feb955d70e9ee7,1787315626,claude[bot],Claude,0,True,3,1,fix
+c_eda3ae1ff569e24b,1787312299,claude[bot],Claude,0,True,2,1,other
+c_52da35ad0b5c6738,1787312299,claude[bot],Claude,0,True,2,1,fix
+c_228f0b1cd546cf54,1787310976,claude[bot],Claude,0,True,1,0,feature: add
+c_79855c6be7781e71,1787310976,claude[bot],Claude,0,True,2,1,fix
+c_ee86a133d90b5d63,1787308306,dev_0974,Claude,0,False,1,0,feature: add
+c_bd8b9a0a469aa804,1787306216,dev_0974,Claude,0,False,7,0,other
+c_4f265a74a48637ec,1787203608,claude[bot],Claude,0,True,1,0,other
+c_3c5ac64a39912269,1787036385,claude[bot],Claude,0,True,1,0,feature: add
+c_7ea8e736d2a6d8fa,1787030823,claude[bot],Claude,0,True,1,0,refactor
+c_d13bb5ac48c5c517,1786771349,claude[bot],Claude,0,True,1,0,other
+c_48488f08cfc9d531,1786686445,claude[bot],Claude,0,True,1,0,other
+c_78ce0ac4fd3b625a,1786600170,claude[bot],Claude,0,True,1,0,other
+c_1379d80b94d874ae,1786513699,claude[bot],Claude,0,True,1,0,other
+c_ba368a4ba28fae22,1786426853,claude[bot],Claude,0,True,1,0,other
+c_209c5624b6e752a9,1786167313,claude[bot],Claude,0,True,1,0,other
+c_382b633660a47b12,1786081677,claude[bot],Claude,0,True,1,0,other
+c_ac2c3558240d5e65,1785997166,claude[bot],Claude,0,True,1,0,fix
+c_be1ff9ee448cca65,1785910364,claude[bot],Claude,0,True,1,0,feature: add
+c_dbf1b7d0b82111be,1785824270,claude[bot],Claude,0,True,1,0,fix
+c_e690e40b81e7fbec,1785478876,claude[bot],Claude,0,True,1,0,fix
+c_723e8fb29ae58d65,1785305963,claude[bot],Claude,0,True,1,0,other
+c_5e241f79e6663542,1785148328,claude[bot],Claude,0,True,2,0,feature: add
+c_9cc13506924efe68,1784960022,claude[bot],Claude,0,True,1,0,fix
+c_71598595c544e2f7,1784873715,claude[bot],Claude,0,True,1,0,fix
+c_2c19705ed3e9c59d,1784711849,claude[bot],Claude,0,True,2,1,fix
+c_dd863a6b5ce2efff,1784711849,claude[bot],Claude,0,True,3,3,feature: add
+c_4b61700f5768595b,1784711749,claude[bot],Claude,0,True,1,0,test
+c_d37b63e6a88e2baf,1784711749,claude[bot],Claude,0,True,1,1,other
+c_185a6324b5afdfdd,1784629089,claude[bot],Claude,0,True,2,0,feature: add
+c_037d9aae6e8cc386,1784614679,claude[bot],Claude,0,True,1,0,fix
+c_4c0575590a74dbb4,1784268701,claude[bot],Claude,0,True,1,0,fix
+c_f3265a608f2479fb,1784182138,claude[bot],Claude,0,True,1,0,fix
+c_175b9c476ac6548a,1784013806,claude[bot],Claude,0,True,1,0,feature: add
+c_c482c47bd122c363,1784013806,claude[bot],Claude,0,True,2,0,feature: add
+c_1c584306a27efb88,1784013536,claude[bot],Claude,0,True,1,1,feature: add
+c_942f78a896b8d978,1784013169,claude[bot],Claude,0,True,1,1,other
+c_44e771783918d1a4,1783750135,claude[bot],Claude,0,True,1,0,feature: add
+c_d1865a882b7acf67,1783665315,claude[bot],Claude,0,True,1,0,feature: add
+c_84b9a576fb53b897,1783591073,dev_0160,Claude,0,False,3,2,fix
+c_79c67eff81227323,1783406453,claude[bot],Claude,0,True,1,0,feature: add
+c_0c51229b72de3f63,1782974051,claude[bot],Claude,0,True,1,0,fix
+c_3d787779f1177ce6,1782817653,claude[bot],Claude,0,True,2,0,feature: add
+c_895bb03f533ca057,1782801828,claude[bot],Claude,0,True,1,0,fix
+c_d457cf97be67eeba,1782541716,claude[bot],Claude,0,True,1,0,fix
+c_1919eb4e95f76f97,1782464508,dev_0160,Claude,0,False,3,0,other
+c_9c4b052436c7372c,1782456027,claude[bot],Claude,0,True,1,0,fix
+c_91bfe46bcf11beb0,1782378325,claude[bot],Claude,0,True,2,0,feature: add
+c_7afa7a849c67d09a,1782292178,claude[bot],Claude,0,True,2,1,fix
+c_2c7ac7ef54d5370a,1782292178,claude[bot],Claude,0,True,2,1,fix
+c_abdb256afbd54e7a,1782283002,claude[bot],Claude,0,True,1,0,fix
+c_b34fa13aca7eaecf,1782196875,claude[bot],Claude,0,True,1,0,other
+c_ae65fc458f68ba2a,1781938020,claude[bot],Claude,0,True,1,0,fix
+c_1b6541da115b1453,1781852533,claude[bot],Claude,0,True,1,0,fix
+c_024ba1efb0e5ceb8,1781765495,claude[bot],Claude,0,True,1,0,feature: add
+c_e59fb74bdc4664df,1781679552,claude[bot],Claude,0,True,1,0,feature: add
+c_44a9dac3c85d1dc1,1781603573,claude[bot],Claude,0,True,1,1,other
+c_faa35660b3b049b8,1781602320,dev_0160,Claude,0,False,3,0,test
+c_0b569399e2f6b208,1781602320,dev_0160,Claude,0,False,1,0,other
+c_e82b19b1acfc534c,1781602320,dev_0160,Claude,0,False,3,0,test
+c_b06258a36895ba1b,1781602320,dev_0160,Claude,0,False,2,1,other
+c_6429c7c6e59f9c02,1781602320,dev_0160,Claude,0,False,1,1,other
+c_b33a6499a5249619,1781602320,dev_0160,Claude,0,False,1,1,other
+c_7bdcb3def6fc9b8c,1781602320,dev_0160,Claude,0,False,1,1,other
+c_f8a5d14638fe20bc,1781602320,dev_0160,Claude,0,False,1,1,other
+c_aa84a503c6a9b5d2,1781602320,dev_0160,Claude,0,False,1,1,other
+c_72b87a780879cab8,1781602320,dev_0160,Claude,0,False,2,1,other
+c_974f06a646a0f96e,1781602320,dev_0160,Claude,0,False,14,1,other
+c_848f3792edbc0c23,1781602320,dev_0160,Claude,0,False,3,1,feature: add
+c_c1c9ef5c527feb6e,1781593506,claude[bot],Claude,0,True,1,0,fix
+c_975286c87dc6ec48,1781333349,claude[bot],Claude,0,True,1,0,feature: add
+c_20f6d90d6ecf933e,1781246991,claude[bot],Claude,0,True,1,0,feature: add
+c_2122cdadce8134bc,1781245354,claude[bot],Claude,0,True,1,0,fix
+c_3f508178712fb4b0,1781085500,dev_0160,Claude,0,False,1,0,build
+c_0eb7ea2ad4afb073,1781081601,dev_0160,Claude,0,False,2,2,other
+c_0b077b46ba6da5b5,1781081601,dev_0160,Claude,0,False,2,1,other
+c_512bf83256eab7cb,1781074175,claude[bot],Claude,0,True,1,0,feature: add
+c_dc61b2e9967f20cc,1780411864,dev_0974,Claude,0,False,6,3,other
+c_231989d6eba16350,1779950443,claude[bot],Claude,0,True,1,0,fix
+c_3703140c5649a04e,1779800330,claude[bot],Claude,0,True,1,1,refactor
+c_7e3760e76b939437,1779800330,claude[bot],Claude,0,True,1,1,fix
+c_6afe178d00bd592e,1779450702,dev_0974,Claude,0,False,2,0,other
+c_85d7ecca26f5cf68,1779450476,dev_0974,Claude,0,False,1,1,other
+c_b5f149208846e0c7,1779449944,dev_0974,Claude,0,False,3,3,other
+c_3f7d83c3911da6ae,1779449740,dev_0974,Claude,0,False,3,1,other
+c_95907da814208bb6,1779449728,dev_0974,Claude,0,False,2,2,build
+c_b9a62af5a4d9c86f,1779446538,dev_0974,Claude,0,False,2,2,feature: add
+c_2c14a4da2993e4a6,1779446537,dev_0974,Claude,0,False,2,1,other
+c_85b9e737f58a2174,1779446219,dev_0974,Claude,0,False,2,2,fix
+c_9ea13155f115d312,1779431984,dev_0160,Claude,0,False,2,0,other
+c_a47c9dbbb81b3e29,1779345839,claude[bot],Claude,0,True,2,1,feature: add
+c_9a4713ba90a8b4c0,1779259466,claude[bot],Claude,0,True,2,1,other
+c_afb0dfa408e5a3f6,1779251059,claude[bot],Claude,0,True,4,4,fix
+c_decf7adb3c8f56e9,1779172984,claude[bot],Claude,0,True,2,1,fix
+c_6a8489a6165720fa,1778912550,claude[bot],Claude,0,True,2,1,fix
+c_e1b5b49b2b03a282,1778834793,claude[bot],Claude,0,True,2,1,fix
+c_b6d3e3705b3b95fd,1778826502,claude[bot],Claude,0,True,2,1,fix
+c_921c429c40334344,1778742817,claude[bot],Claude,0,True,2,1,fix
+c_1caa1852aa7012c8,1778254095,dev_0974,Claude,0,False,1,1,other
+c_05ec2b098b03f813,1778253723,dev_0974,Claude,0,False,1,1,feature: add
+c_5980d19470035793,1778250809,dev_0974,Claude,0,False,1,1,other
+c_f950d9a12d6e65b7,1778250524,dev_0974,Claude,0,False,1,1,fix
+c_793673a464fccafc,1778248802,dev_0974,Claude,0,False,1,0,refactor
+c_dbb58c1654c81fe5,1778246682,dev_0974,Claude,0,False,2,1,build
+c_1a877694da97bc29,1778245634,dev_0974,Claude,0,False,2,1,other
+c_dad134ca04ea6202,1778244523,dev_0974,Claude,0,False,1,1,other
+c_8268b67dd5ec80fd,1778231430,claude[bot],Claude,0,True,1,1,refactor
+c_7b90df843d60ba13,1778134586,claude[bot],Claude,0,True,2,1,fix
+c_25baaae75d011ee1,1777961350,claude[bot],Claude,0,True,2,1,fix
+c_2793b0525b2c6ea5,1777529732,claude[bot],Claude,0,True,2,1,fix
+c_430f70d9b4ef7204,1777461305,dev_0160,Claude,0,False,1,0,other
+c_f18d2174f26f0338,1777461305,dev_0160,Claude,0,False,1,0,other
+c_d04c542fddc16da0,1777443298,claude[bot],Claude,0,True,2,1,fix
+c_d02dabc2d0cd9152,1777364502,dev_0160,Claude,0,False,1,0,other
+c_8cd3a4e22d0de589,1777361369,dev_0160,Claude,0,False,1,0,other
+c_ef69f01d7c1ceaa3,1777359626,dev_0160,Claude,0,False,1,0,feature: add
+c_c47a87e702a2da4c,1777356965,claude[bot],Claude,0,True,2,1,fix
+c_4c823b86a621a483,1777036073,dev_0974,Claude,0,False,1,0,fix
+c_8a0802cb03af085e,1777036068,dev_0974,Claude,0,False,5,3,fix
+c_6de6fc57d0988899,1777030774,dev_0974,Claude,0,False,1,0,other
+c_9ae73fb8a6744ddf,1777027867,claude[bot],Claude,0,True,2,1,fix
+c_0021cb47f14ea749,1776757148,claude[bot],Claude,0,True,2,1,fix
+c_188e31ba038049dc,1776757131,claude[bot],Claude,0,True,2,1,fix
+c_567a18f0f007b10f,1776685232,dev_0160,Claude,0,False,8,4,feature: add
+c_46a841f1871a0da3,1776685232,dev_0160,Claude,0,False,5,1,fix
+c_762d56918b2093a8,1776685232,dev_0160,Claude,0,False,5,3,feature: add
+c_25bf5cbe03bdd644,1776685232,dev_0160,Claude,0,False,3,1,fix
+c_b45ff0b8df060eac,1776685232,dev_0160,Claude,0,False,10,7,feature: add
+c_d1e5396061c2599f,1776435772,dev_0974,Claude,0,False,5,0,other
+c_79b24af898b985e7,1776434432,claude[bot],Claude,0,True,2,1,fix
+c_1033d13a05a42116,1776434398,claude[bot],Claude,0,True,2,1,fix
+c_df4231801622762d,1776434315,claude[bot],Claude,0,True,2,1,fix
+c_2a467abde660ccd9,1776434210,claude[bot],Claude,0,True,2,1,fix
+c_3c7111983dd08124,1776429271,dev_0974,Claude,0,False,3,2,fix
+c_e55d9a1c4508142e,1776426395,dev_0974,Claude,0,False,2,0,fix
+c_e20f13c9fec40b0a,1776426395,dev_0974,Claude,0,False,1,1,revert
+c_f2fbbe9858adc6fc,1776426395,dev_0974,Claude,0,False,1,1,revert
+c_93a121b66379d1ee,1776332717,dev_0160,Claude,0,False,3,3,other
+c_35a33f240c622f0d,1776242561,dev_0160,Claude,0,False,2,1,fix
+c_ff075e691d80ff1a,1776239923,claude[bot],Claude,0,True,2,1,feature: add
+c_1e15bd264891590e,1776238773,dev_0160,Claude,0,False,4,4,fix
+c_fb2ad9ca89f1d1ed,1775559020,claude[bot],Claude,0,True,1,0,fix
+c_34f8d1043e2fa0bb,1775553196,dev_0160,Claude,0,False,2,1,other
+c_9714f17ad1a3e339,1775546595,claude[bot],Claude,0,True,2,1,fix
+c_6a29ef8f0d9f168d,1774356524,dev_0160,Claude,0,False,1,0,fix
+c_4f04c087b8a42f7b,1774024314,dev_0974,Claude,0,False,7,0,fix
+c_77a44d0355600511,1774024314,dev_0974,Claude,0,False,8,0,refactor
+c_95fb1c7139c043b4,1774024314,dev_0974,Claude,0,False,3,1,revert
+c_a9618f9885433fa9,1774024314,dev_0974,Claude,0,False,3,1,other
+c_c157e0a5451c3095,1774024314,dev_0974,Claude,0,False,1,1,refactor
+c_1eb498b08a77b17d,1774024314,dev_0974,Claude,0,False,1,1,other
+c_51632fbee8af1619,1774024313,dev_0974,Claude,0,False,1,1,refactor
+c_b732f01b444681d2,1774024313,dev_0974,Claude,0,False,1,1,feature: add
+c_cc2838540b9dd644,1774024313,dev_0974,Claude,0,False,1,1,other
+c_bb18bdc26b408b68,1774024313,dev_0974,Claude,0,False,18,16,other
+c_2413dcfea20ecbd2,1774024313,dev_0974,Claude,0,False,25,0,other
+c_ac14682118daf1f5,1774024312,dev_0974,Claude,0,False,1,1,feature: add
+c_cfd94dd92d4ddec6,1774024312,dev_0974,Claude,0,False,1,1,other
+c_c885ac6b98f576d3,1774024312,dev_0974,Claude,0,False,3,3,other
+c_75330dc17552cb52,1774024312,dev_0974,Claude,0,False,2,0,other
+c_0f3902bb35ac8595,1774024312,dev_0974,Claude,0,False,6,6,other
+c_86471cf44e84b0bf,1774024312,dev_0974,Claude,0,False,2,2,docs
+c_bbe8c115ae52b6ae,1774024311,dev_0974,Claude,0,False,7,7,other
+c_cb8fea64f246d8f5,1774024311,dev_0974,Claude,0,False,2,2,other
+c_b732e1c7fcf7c37e,1774024311,dev_0974,Claude,0,False,2,2,other
+c_7ae0690e58bfd95d,1774024311,dev_0974,Claude,0,False,3,3,feature: add
+c_bf1a870710adecdb,1774024311,dev_0974,Claude,0,False,2,2,other
+c_107eb65ff401a0fb,1774024310,dev_0974,Claude,0,False,2,2,other
+c_5c79479051707f9f,1774024310,dev_0974,Claude,0,False,6,4,other
+c_b47e451f648aeb25,1774024310,dev_0974,Claude,0,False,7,5,docs
+c_3afd9dbc62f3f2fb,1774024310,dev_0974,Claude,0,False,1,0,other
+c_65f4853239c2ced8,1774024310,dev_0974,Claude,0,False,15,12,feature: add
+c_e1138cdbb68a4e05,1774024309,dev_0974,Claude,0,False,2,0,feature: add
+c_33e696c36f18102c,1774024309,dev_0974,Claude,0,False,19,14,other
+c_c2482d6f8c303edf,1774024309,dev_0974,Claude,0,False,18,9,feature: add
+c_83b3bb804ad309f9,1774024309,dev_0974,Claude,0,False,9,8,other
+c_f3bc40ac7f9dee42,1774024309,dev_0974,Claude,0,False,1,1,fix
+c_31650f9947b1614c,1774024308,dev_0974,Claude,0,False,1,0,other
+c_9ef8c892340f87d0,1774024308,dev_0974,Claude,0,False,1,0,feature: add
+c_9c4a51c405194c81,1774024308,dev_0974,Claude,0,False,1,0,fix
+c_c900062bc0d483c1,1774024308,dev_0974,Claude,0,False,1,0,refactor
+c_787f7353e28693d1,1774024307,dev_0974,Claude,0,False,1,0,other
+c_5e47e25312fc5ed5,1774024307,dev_0974,Claude,0,False,3,0,feature: add
+c_fa1f7c4bb540f305,1774024307,dev_0974,Claude,0,False,1,0,feature: add
+c_1a24683afa9efe38,1773667470,dev_0160,Claude,0,False,4,4,fix
+c_4e0bfd7830e44a41,1773667470,dev_0160,Claude,0,False,1,1,other
+c_d15c61aa170273bb,1773667470,dev_0160,Claude,0,False,13,1,test
+c_3676cc39a268daf6,1773667470,dev_0160,Claude,0,False,5,4,feature: add
+c_8bac60b11a7352ca,1773667470,dev_0160,Claude,0,False,156,151,refactor
+c_287ec27799ca6fbd,1773667470,dev_0160,Claude,0,False,15,14,feature: add
+c_68cb80985bd0323c,1773667470,dev_0160,Claude,0,False,38,10,feature: add
+c_adde1dd638d596ab,1773667470,dev_0160,Claude,0,False,24,23,feature: add
+c_eff115b36e2b1002,1773667470,dev_0160,Claude,0,False,11,9,build
+c_e115081f952707e5,1773667470,dev_0160,Claude,0,False,6,6,refactor
+c_f99b0dcb133f74cd,1773667470,dev_0160,Claude,0,False,2,2,other
+c_7a55fee39605cfd3,1773667470,dev_0160,Claude,0,False,144,132,other
+c_4d4458eb448135d7,1773123297,dev_0974,Claude,0,False,2,1,feature: add
+c_5b57f5766c0a60b8,1770741941,dev_0974,Claude,0,False,1,0,feature: add
+c_2ff3b107c770ab7a,1770380906,dev_0974,Claude,0,False,1,0,other
+c_3d7c5327b48b5108,1770198177,claude[bot],Claude,0,True,2,1,feature: add
+c_058a78835c4fe850,1769773047,dev_0974,Claude,0,False,3,0,other
+c_1bd96c6a99f951f1,1769772621,dev_0974,Claude,0,False,3,0,other
+c_ab665abf0bf0009c,1769772356,dev_0974,Claude,0,False,1,0,other
+c_683c21e048ae683c,1769772050,dev_0974,Claude,0,False,3,0,feature: add
+c_95b904029d5e0a58,1769770918,dev_0974,Claude,0,False,1,0,other
+c_f8825c421c5c9ad3,1769770249,dev_0974,Claude,0,False,2,0,feature: add
+c_23f8c173bd020f55,1769770245,dev_0974,Claude,0,False,1,0,feature: add
+c_6db46c210fb7e79e,1769768086,dev_0974,Claude,0,False,20,0,feature: add
+c_22545827275bd286,1769764812,claude[bot],Claude,0,True,2,1,feature: add
+c_fed4d9229ceee508,1769431652,claude[bot],Claude,0,True,2,1,feature: add
+c_ce95ae7af7ec0490,1769180964,claude[bot],Claude,0,True,2,1,feature: add
+c_377f5db98f3ec4a9,1769078124,dev_0974,Claude,0,False,1,0,other
+c_eea70f3edda66ee7,1769078090,dev_0974,Claude,0,False,1,0,feature: add
+c_edd4c054adfd7b9b,1769077564,dev_0974,Claude,0,False,1,0,fix
+c_9012a5759bd558e1,1769075428,dev_0974,Claude,0,False,1,0,other
+c_542d66e5f084e49e,1768581884,dev_0974,Claude,0,False,1,0,feature: add
+c_91dbbed807e06c65,1768580925,dev_0974,Claude,0,False,1,1,feature: add
+c_12d335c8db3b46ce,1768571640,dev_0974,Claude,0,False,1,0,test
+c_7bc4caf217e53969,1768568939,dev_0974,Claude,0,False,1,0,other
+c_66e57423d123c5bd,1768568616,dev_0974,Claude,0,False,2,0,build
+c_5dd9a825b8652b4f,1768568117,dev_0974,Claude,0,False,1,0,other
+c_8f2be0db2b2258a2,1768568100,dev_0974,Claude,0,False,1,0,build
+c_3b1f8fcda5301922,1768564601,dev_0974,Claude,0,False,2,0,other
+c_8ec529cdf96d6aaa,1768564438,dev_0974,Claude,0,False,1,0,feature: add
+c_cd95e7311731f32f,1768289502,dev_0974,Claude,0,False,1,0,feature: add
+c_a8458e79e0787dcd,1768280977,dev_0974,Claude,0,False,1,0,build
+c_853c8f86a9e246fa,1768280727,dev_0974,Claude,0,False,3,0,feature: add
+c_0acadfa53b0c3281,1768219483,dev_0974,Claude,0,False,2,1,feature: add
+c_f4f183fedd6a791c,1768219259,dev_0974,Claude,0,False,2,1,other
+c_24d228a17b4b6799,1768219136,dev_0974,Claude,0,False,1,0,feature: add
+c_7a8ec7f3af073da1,1768218904,dev_0974,Claude,0,False,1,0,fix
+c_c8f81e1449c5443d,1768218904,dev_0974,Claude,0,False,1,1,other
+c_6bdec6f03021c361,1768218904,dev_0974,Claude,0,False,1,0,feature: add
+c_5b085a0c353309a4,1768218476,claude[bot],Claude,0,True,2,1,fix
+c_9703493d3e829134,1767978334,dev_0974,Claude,0,False,1,0,other
+c_1feab8c9ed5cb28f,1767977962,dev_0974,Claude,0,False,6,5,build
+c_a4b7c7da412ef634,1767972633,dev_0974,Claude,0,False,1,1,fix
+c_dde66e22210cb567,1767972129,dev_0974,Claude,0,False,1,0,fix
+c_85c8750b6bd84b10,1767971568,dev_0974,Claude,0,False,2,2,build
+c_d967ea5689de1401,1767971142,dev_0974,Claude,0,False,1,0,test
+c_33d6c468b9c0f4dc,1767970944,dev_0974,Claude,0,False,1,1,build
+c_699c801c317a807b,1767970792,dev_0974,Claude,0,False,1,0,other
+c_ff8b101be81d422a,1767970384,dev_0974,Claude,0,False,1,0,other
+c_f68d312aa13e7965,1767885359,dev_0974,Claude,0,False,1,0,other
+c_cbf44684a36a3f31,1767885359,dev_0974,Claude,0,False,2,0,fix
+c_3f4642496a3ff71b,1767885358,dev_0974,Claude,0,False,4,1,docs
+c_1310f6d2a6ff716f,1767884041,claude[bot],Claude,0+1,True,1,0,fix
+c_4f5a96ae860d51a3,1767850363,dev_0974,Claude,0,False,6,0,fix
+c_b379db6c6210f32a,1767821815,dev_0974,Claude,0,False,1,0,feature: add
+c_c89868d8dbb7dc59,1767821556,dev_0974,Claude,0+1,False,2,0,fix
+c_db9326727e2fa323,1767820920,claude[bot],Claude,0+1,True,2,0,fix
+c_6e4727317a2f9fd2,1767819243,claude[bot],Claude,0+1,True,1,0,fix
+c_d7f65431ec7c5d48,1767804118,claude[bot],Claude,0+1,True,1,0,fix
+c_8bd79e9edc9decde,1767801645,dev_0974,Claude,0+1,False,8,0,feature: add
+c_8a55f8fe5500c79d,1767801440,dev_0974,Claude,0+1,False,4,0,build
+c_9382112d019f6b41,1767800721,dev_0974,Claude,0+1,False,8,0,other
+c_436bd432abebc81d,1767800114,dev_0974,Claude,0+1,False,1,0,feature: add
+c_7ca2ef09f42b496a,1767799571,dev_0974,Claude,0+1,False,1,0,other
+c_998474002387432f,1767799209,dev_0974,Claude,0+1,False,3,0,feature: add
+c_d48e59473c967efb,1767798097,dev_0974,Claude,0+1,False,8,0,fix
+c_547664af8d9ff8e6,1767797954,dev_0974,Claude,0+1,False,6,0,feature: add
+c_ec233d4dd1975365,1767795829,dev_0974,Claude,0+1,False,1,0,fix
+c_aad8dcf7ba94d1d6,1767795779,dev_0974,Claude,0+1,False,6,0,feature: add
+c_c399a480b8fc10e0,1767736492,dev_0974,Claude,0+1,False,1,0,docs
+c_ed357df9c427c345,1767736062,dev_0974,Claude,0+1,False,1,0,other
+c_506b2769ecdb6d84,1767735867,dev_0974,Claude,0+1,False,5,0,feature: add
+c_177fe701a075dcec,1767735144,dev_0974,Claude,0+1,False,1,0,other
+c_a384ec19d23a97d5,1767734546,dev_0974,Claude,0+1,False,1,0,feature: add
+c_8156c80d77bfe776,1767733396,dev_0974,Claude,0+1,False,1,0,fix
+c_5404f7e262e954ca,1767732506,dev_0974,Claude,0+1,False,1,0,other
+c_dfd4085f2aaeb10b,1767731376,dev_0974,Claude,0+1,False,1,1,feature: add
+c_894b7ac5d7802292,1767693847,dev_0974,Claude,0+1,False,1,0,feature: add
+c_d72a050a5516e06b,1767692515,dev_0974,Claude,0+1,False,4,0,other
+c_8941270e34eda4a2,1767692236,dev_0974,Claude,0+1,False,4,0,build
+c_1e418bce743eddaf,1767691306,dev_0974,Claude,0+1,False,11,0,build
+c_dddda4935b829c58,1767689332,dev_0974,Claude,0+1,False,1,0,fix
+c_df5fb6688537d2d5,1767688269,dev_0974,Claude,0+1,False,1,0,build
+c_230998a6ec87d8aa,1767686916,dev_0974,Claude,0+1,False,2,0,feature: add
+c_95f17fb5e749584c,1767651508,dev_0974,Claude,0+1,False,3,0,other
+c_d20dfb8643f47653,1767645369,dev_0974,Claude,0+1,False,4,0,feature: add
+c_a2a1759d318c96d5,1767633818,dev_0974,Claude,0+1,False,4,0,feature: add
+c_e5dc260da0e6d53a,1767631868,dev_0974,Claude,0+1,False,3,0,fix
+c_ecf5eccd36ac8789,1767629666,dev_0974,Claude,0+1,False,1,0,build
+c_f0f888dffd71baaa,1767629659,dev_0974,Claude,0+1,False,2,1,fix
+c_51fa99973a852e0a,1767627444,dev_0974,Claude,0+1,False,1,0,feature: add
+c_788b5bca9fa78914,1767600861,dev_0974,Claude,0+1,False,1,0,feature: add
+c_0a0822183e44833e,1767600833,dev_0974,Claude,0+1,False,2,0,other
+c_6c47f6abc4036122,1767600565,dev_0974,Claude,0+1,False,1,0,test
+c_ae90b7c6451c6198,1767599998,dev_0974,Claude,0+1,False,1,0,fix
+c_d27dabc9f2215713,1767478938,dev_0974,Claude,0+1,False,2,0,other
+c_7e008ea19d18eebb,1767478767,dev_0974,Claude,0+1,False,3,2,feature: add
+c_56ce1e10effe3909,1767476722,dev_0974,Claude,0+1,False,3,1,feature: add
+c_fd83b427aa2152e6,1767475913,dev_0974,Claude,0+1,False,1,0,other
+c_cbf22b9710c83c44,1767475818,dev_0974,Claude,0+1,False,2,1,feature: add
+c_65c4812d143cf265,1767475818,dev_0974,Claude,0+1,False,2,1,feature: add
+c_634091a5a15bae5f,1767475818,dev_0974,Claude,0+1,False,1,0,other
+c_7015f19ff12a8b4a,1767475817,dev_0974,Claude,0+1,False,1,0,feature: add
+c_7b9f646e66cf8e9c,1767475801,claude[bot],Claude,0+1,True,1,0,test
+c_ba3c72bed108d210,1767474456,claude[bot],Claude,0+1,True,1,0,test
+c_8d43c1cd835e84ea,1767473810,claude[bot],Claude,0+1,True,2,1,fix
+c_5875e01ce65a771a,1767395388,dev_0974,Claude,0+1,False,2,1,feature: add
+c_46c6c662983d8caf,1767395371,claude[bot],Claude,0+1,True,3,2,build
+c_b895535fdda95ca0,1767395371,claude[bot],Claude,0+1,True,2,2,build
+c_bb0d163265776519,1767394560,dev_0974,Claude,0+1,False,31,2,other
+c_cc8d0905dccf5a70,1767389558,dev_0974,Claude,0+1,False,2,1,other
+c_4cb6e5f85933998d,1767389461,dev_0974,Claude,0+1,False,1,0,feature: add
+c_1a6e5678f93e20a7,1767389275,dev_0974,Claude,0+1,False,1,1,fix
+c_8f85e7ae0bd96b47,1767389215,dev_0974,Claude,0+1,False,1,1,fix
+c_e98a59872757ea06,1767367495,dev_0974,Claude,0+1,False,1,1,refactor
+c_f71f69199c24c14f,1767367494,dev_0974,Claude,0+1,False,1,1,refactor
+c_976133282b002b4c,1767364102,dev_0974,Claude,0+1,False,21,11,refactor
+c_4b2dc9b8c079685f,1767361127,dev_0974,Claude,0+1,False,6,1,fix
+c_5d261dc411a2b264,1767345078,dev_0974,Claude,0+1,False,3,2,feature: add
+c_fe3c70461cb126e8,1767344347,dev_0974,Claude,0+1,False,6,6,feature: add
+c_6cc4e80efa87131d,1767015568,dev_0974,Claude,0+1,False,1,0,feature: add
+c_c5cae65f864d202f,1767008667,dev_0974,Claude,0+1,False,12,0,feature: add
+c_4865d20fae5b9981,1767005921,dev_0974,Claude,0+1,False,1,0,fix
+c_285dc315922a073c,1766997033,dev_0974,Claude,0+1,False,2,0,other
+c_767a5a28b94b3441,1766996679,dev_0974,Claude,0+1,False,3,1,build
+c_e8aa69adba16b158,1766996017,dev_0974,Claude,0+1,False,9,2,refactor
+c_78442e3584058476,1766995557,dev_0974,Claude,0+1,False,4,2,refactor
+c_0c0503f64d704208,1766995320,dev_0974,Claude,0+1,False,4,4,other
+c_1758fbe1d812e281,1766995320,dev_0974,Claude,0+1,False,3,1,build
+c_93efe47dddb6e1ae,1766995319,dev_0974,Claude,0+1,False,7,3,refactor
+c_f91970e448aa4c9e,1766995319,dev_0974,Claude,0+1,False,4,0,refactor
+c_a9221b5e459dcc79,1766993575,claude[bot],Claude,0+1,True,4,0,test
+c_bb0ea16d5d71e29c,1766840404,dev_0974,Claude,0+1,False,1,0,feature: add
+c_4346aa040f6813f5,1766838213,dev_0974,Claude,0+1,False,1,0,feature: add
+c_a825adae08669526,1766837986,dev_0974,Claude,0+1,False,1,0,fix
+c_27fa0556d4bbb499,1766837195,dev_0974,Claude,0+1,False,4,0,feature: add
+c_941302ec2ba3d938,1766824995,dev_0974,Claude,0+1,False,1,0,fix
+c_ede1cf848b1b9da2,1766824732,dev_0974,Claude,0+1,False,1,0,fix
+c_cf5e16d3871209f1,1766824378,dev_0974,Claude,0+1,False,1,0,feature: add
+c_e348e6cbbf60a04b,1766823385,dev_0974,Claude,0+1,False,3,0,refactor
+c_18af5cf4870cb02f,1766820437,dev_0974,Claude,0+1,False,1,0,other
+c_fbb8514be0156a63,1766818216,dev_0974,Claude,0+1,False,1,0,docs
+c_54327b9071e01c2c,1766817924,dev_0974,Claude,0+1,False,1,0,fix
+c_14943efe61ad0558,1766817302,dev_0974,Claude,0+1,False,1,0,other
+c_6816acdc78ac635e,1766817003,dev_0974,Claude,0+1,False,3,0,test
+c_7edca8de068cbd6c,1766782446,dev_0974,Claude,0+1,False,1,0,other
+c_3e3b895bd661c6d0,1766782402,dev_0974,Claude,0+1,False,1,0,test
+c_0b3404c106190818,1766782278,dev_0974,Claude,0+1,False,3,0,other
+c_185854f621d5d9ad,1766781468,dev_0974,Claude,0+1,False,1,0,feature: add
+c_e473c14f6e40d534,1766781128,dev_0974,Claude,0+1,False,1,0,fix
+c_8d9542a68a023277,1766780757,dev_0974,Claude,0+1,False,1,0,feature: add
+c_cfbba3167c392516,1766780578,dev_0974,Claude,0+1,False,2,0,other
+c_308b84ce03f3ba62,1766780158,dev_0974,Claude,0+1,False,1,0,feature: add
+c_a7288cbc014aa852,1766779896,dev_0974,Claude,0+1,False,1,0,other
+c_80d78772165ec22d,1766779695,dev_0974,Claude,0+1,False,1,0,other
+c_2e2deee470bdc724,1766779384,dev_0974,Claude,0+1,False,1,0,test
+c_a3ec81715aedde23,1766778055,dev_0974,Claude,0+1,False,1,0,other
+c_87a191afa45ebe52,1766777964,dev_0974,Claude,0+1,False,1,0,feature: add
+c_5c26b0cb7324cd5e,1766777779,dev_0974,Claude,0+1,False,3,0,feature: add
+c_5daa7da15bb92fcd,1766777043,dev_0974,Claude,0+1,False,2,0,docs
+c_9ccb984f58a1010f,1766733355,dev_0974,Claude,0+1,False,1,0,feature: add
+c_cc343723b54b8823,1766732397,dev_0974,Claude,0+1,False,1,0,fix
+c_5b00abe68b5b2257,1766731756,dev_0974,Claude,0+1,False,2,0,feature: add
+c_37d2d08ce7ed317a,1766731756,dev_0974,Claude,0+1,False,1,0,feature: add
+c_8ce6f4978d61edeb,1766731755,dev_0974,Claude,0+1,False,1,0,other
+c_a8332e91680f89b1,1766729506,dev_0974,Claude,0+1,False,1,0,other
+c_d889a32885b89dd2,1766702147,dev_0974,Claude,0+1,False,1,0,other
+c_f1dda6e2a09acaf4,1766701483,dev_0974,Claude,0+1,False,1,0,other
+c_b1d8ac40d73a99cc,1766700999,dev_0974,Claude,0+1,False,1,0,fix
+c_5ffa5e3e780ffa61,1766700863,dev_0974,Claude,0+1,False,3,0,docs
+c_b485b40cbdc10eb9,1766700268,dev_0974,Claude,0+1,False,8,0,other
+c_50d37b233589e3c1,1766699858,dev_0974,Claude,0+1,False,1,1,fix
+c_d860956b6fcfab58,1766699503,dev_0974,Claude,0+1,False,1,1,fix
+c_f71da4306f3cb5e3,1766699110,dev_0974,Claude,0+1,False,5,4,feature: add
+c_6631269fbfa84f92,1766561265,dev_0974,Claude,0+1,False,4,3,other
+c_c86b9b55f4023d8c,1766560690,dev_0974,Claude,0+1,False,10,8,revert
+c_c3dd0693c1e00291,1766560194,dev_0974,Claude,0+1,False,1,0,feature: add
+c_67595cce35333c73,1766559852,dev_0974,Claude,0+1,False,1,0,fix
+c_def33be34a1465c6,1766559661,dev_0974,Claude,0+1,False,1,0,feature: add
+c_ecfe57e7344893c2,1766557718,dev_0974,Claude,0+1,False,8,6,build
+c_027fcf834c204530,1766520388,dev_0974,Claude,0+1,False,2,2,other
+c_74d2f34a2367e1d7,1766509782,dev_0974,Claude,0+1,False,2,2,other
+c_f8309294457bcff5,1766509161,dev_0974,Claude,0+1,False,5,3,fix
+c_9dc13419a2318a38,1766508555,dev_0974,Claude,0+1,False,1,0,fix
+c_1c80521c55eb910c,1766508298,dev_0974,Claude,0+1,False,6,4,build
+c_364171ab04fbefca,1766507622,dev_0974,Claude,0+1,False,4,4,other
+c_0cb5dccfceabf2c4,1766507457,dev_0974,Claude,0+1,False,1,1,build
+c_bfe9204a78d59256,1766507367,dev_0974,Claude,0+1,False,13,12,refactor
+c_d2e59929e80e42ee,1766505829,dev_0974,Claude,0+1,False,1,1,other
+c_226a196dbde1dd44,1766503982,dev_0974,Claude,0+1,False,1,1,build
+c_ce2196ba2348d760,1766503724,dev_0974,Claude,0+1,False,6,4,refactor
+c_5777c283367c672e,1766503116,dev_0974,Claude,0+1,False,2,1,refactor
+c_026f46fd2eac38ba,1766502440,dev_0974,Claude,0+1,False,1,1,feature: add
+c_e3bcdd5a19834082,1766502331,dev_0974,Claude,0+1,False,1,1,fix
+c_1ecb2b0dc9a7b1e7,1766501876,dev_0974,Claude,0+1,False,1,1,build
+c_e3cbf5430b3582f6,1766498230,dev_0974,Claude,0+1,False,4,3,refactor
+c_c0c7dff8f4df39fa,1766496918,dev_0974,Claude,0+1,False,1,0,other
+c_4bb16a837bd9e06b,1766496742,dev_0974,Claude,0+1,False,8,4,other
+c_da8d430e4bd5e03b,1766496164,claude[bot],Claude,0+1,True,1,1,fix
+c_726ca2b6917241df,1766495671,dev_0974,Claude,0+1,False,1,0,feature: add
+c_3548bd84039e42af,1766495449,dev_0974,Claude,0+1,False,1,0,other
+c_fa1cef322714ba74,1766495122,dev_0974,Claude,0+1,False,1,0,other
+c_ef1373bc30face7e,1766494574,dev_0974,Claude,0+1,False,3,0,other
+c_8ce3dfe81342830c,1766488030,dev_0974,Claude,0+1,False,1,1,feature: add
+c_0e302a0417422a70,1766485033,dev_0974,Claude,0+1,False,3,2,refactor
+c_912ba2c857e7e576,1766484666,dev_0974,Claude,0+1,False,1,0,feature: add
+c_2b606e8790077e52,1766408295,dev_0974,Claude,0+1,False,3,1,other
+c_b5f43f3a78dc532b,1766150091,dev_0974,Claude,0+1,False,1,1,refactor
+c_140b901a88b27ec8,1766147375,dev_0974,Claude,0+1,False,2,1,fix
+c_f015f8cfbb78c999,1766146638,dev_0974,Claude,0+1,False,1,1,fix
+c_9a247a5ac8af13ae,1765559902,dev_0974,Claude,0+1,False,3,2,refactor
+c_f6435fec3a35e02f,1765545898,dev_0974,Claude,0+1,False,3,2,other
+c_b58013f774dcf3f4,1765545898,dev_0974,Claude,0+1,False,1,0,feature: add
+c_77254516d2cefb74,1765545897,dev_0974,Claude,0+1,False,8,5,refactor
+c_6db07178b409c4c9,1765536057,claude[bot],Claude,0+1,True,1,0,other
+c_372e01ce554603ca,1765535314,claude[bot],Claude,0+1,True,1,1,fix
+c_54df3d7952590512,1765277913,dev_0974,Claude,0+1,False,1,1,build
+c_c11cc0ef57c75afd,1764336944,claude[bot],Claude,0+1,True,1,1,fix
+c_8b6462f6c6851428,1763732059,claude[bot],Claude,0+1,True,1,0,feature: add
+c_59645c0dc2091dc4,1763732059,claude[bot],Claude,0+1,True,2,2,other
+c_8a0b95d14ba99bec,1763731967,claude[bot],Claude,0+1,True,1,1,fix
+c_8dd0be013a867deb,1763731613,claude[bot],Claude,0+1,True,1,0,test
+c_59f24126b0b2a3b1,1763731613,claude[bot],Claude,0+1,True,1,1,feature: add
+c_890d5e86cd0a201d,1763731514,claude[bot],Claude,0+1,True,1,1,fix
+c_7efc090a9f1f47f6,1762526190,claude[bot],Claude,0+1,True,2,2,fix
+c_f115cb1af6cac56e,1762521275,claude[bot],Claude,0+1,True,1,1,other
+c_d755aa2cbbd89782,1762521146,claude[bot],Claude,0+1,True,1,1,other
+c_c1084a08c12c1b67,1761305979,claude[bot],Claude,0+1,True,2,0,other
+c_51d7c6f998478a03,1761305929,claude[bot],Claude,0+1,True,1,0,feature: add
+c_08bf0cd66e3042db,1760939145,claude[bot],Claude,0+1,True,1,1,fix
+c_f62b68e70415c89d,1760939091,claude[bot],Claude,0+1,True,2,2,feature: add
+c_4d83edd038ba0591,1760724947,claude[bot],Claude,0+1,True,1,1,fix
+c_0171852e3d8468a7,1760694063,claude[bot],Claude,0+1,True,9,9,other
+c_2ee9b8522e8dfa64,1760426616,claude[bot],Claude,0+1,True,1,1,fix
+c_6f4d44a733adbf90,1760367707,claude[bot],Claude,0+1,True,1,0,fix
+c_f6edbba89219acd4,1760367649,claude[bot],Claude,0+1,True,2,1,fix
+c_4cd1ff59f80f3798,1760014292,claude[bot],Claude,0+1,True,1,1,other
+c_7444e5ea9954b61a,1760012159,claude[bot],Claude,0+1,True,2,1,feature: add
